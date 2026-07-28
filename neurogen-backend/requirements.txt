@@ -1,0 +1,22 @@
+requests
+arxiv
+semanticscholar
+google-search-results  # SerpAPI package
+sentence-transformers
+faiss-cpu
+chromadb
+numpy
+pandas
+matplotlib
+streamlit
+openai
+python-dotenv
+fastapi
+uvicorn[standard]
+pydantic
+scikit-learn
+PyPDF2
+pymupdf
+beautifulsoup4
+lxml
+html5lib
